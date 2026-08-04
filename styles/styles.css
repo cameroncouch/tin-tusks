@@ -244,7 +244,6 @@ section p {
 
 #hours {
     font-size: 16px;
-    font-weight: bold;
 }
 
 #hours h2,
@@ -252,9 +251,43 @@ section p {
     padding: 0px 20px;
 }
 
+.hours-window {
+    display: flex;
+    justify-content: center;
+    padding: 1rem 0 2rem;
+}
+
+.hours-table {
+    border-collapse: collapse;
+    background-color: var(--primary-white);
+    border: 8px solid var(--primary-black);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    width: fit-content;
+    min-width: 420px;
+    max-width: 90%;
+    table-layout: auto;
+}
+
+.hours-table td {
+    padding: 0.85rem 1rem;
+    border: 2px solid var(--primary-black);
+    color: var(--primary-black);
+    font-family: "Alata", sans-serif;
+    white-space: nowrap;
+    font-size: 0.95rem;
+}
+
+.hours-table .day-label {
+    text-align: left;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-weight: 700;
+}
+
+
 #hours p {
     padding: 10px 20px;
-    background-color: var(--primary-white);
+    background-color: transparent;
 }
 
 #menu {
